@@ -19,11 +19,7 @@
 
 - **[Runic](https://github.com/jenreh/runic)** - Graph schema migrations and ORM for Cypher-based graph databases. Currently supports Neo4j, FalkorDB, Memgraph, ArcadeDB and Apache AGE
 
-### AI Agents and MCP Tools
-
-**[Tiberio](https://github.com/jenreh/tiberio)** - Alexa Skill that runs locally on your own server, currently integrated with _harmonyhub_py_, _homekit-py_ and _fritzhome_py_
-
-#### Homeautomation CLIs and MCP Servers
+### Homeautomation CLIs and MCP Servers
 
 - [harmonyhub-py](https://github.com/jenreh/harmonyhub-py) - Logitech Harmony Hub
 - [homekit-py](https://github.com/jenreh/homekit-py) - Apple Homekit
@@ -33,7 +29,8 @@
 
 All integrations support **CLI** and **MCP** and are easily integratable into e.g. Claude Code or other LLM Clients that support local MCP servers and skills.
 
-### Project Templates
+### Tools & Templates
 
 - [project-kit](https://github.com/jenreh/project-kit-template) - [Copier](https://copier.readthedocs.io/en/stable/) based python project template.
 - [agent-skills](https://github.com/jenreh/agent-skills) - Skills repository linked as git subtree into the projects. Use with **project-kit** or solo
+- [pypress](https://github.com/jenreh/pypress) - Read you markdown based documentation in a nice looking website
