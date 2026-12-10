@@ -2,16 +2,13 @@
 
 ### Python based UIs using the [Reflex.dev](https://github.com/reflex-dev) Framework
 
-- **[Appkit](https://github.com/jenreh/appkit)** Framework with UI components based on [mantine.dev](https://mantine.dev/), 
+- **[AppKit](https://github.com/jenreh/appkit)** – A modular framework for building full-stack Python apps with [Reflex](https://reflex.dev), with UI components based on [Mantine](https://mantine.dev). Each package can be installed and used on its own in any AppKit-based project.
 
-    - [appkit-commons](https://github.com/jenreh/appkit/tree/main/components/appkit-commons) - Configuration Management, Database convenience, Scheduler, DI with Service Registry
-    - [appkit-user](https://github.com/jenreh/appkit/tree/main/components/appkit-user) - Enterprise user management with SSO support, RBAC, Login and Admin UI
-    - [appkit-mantine](https://github.com/jenreh/appkit/tree/main/components/appkit-mantine) - Comprehensive [Mantine.dev](https://mantine.dev) UI wrapper for Reflex.dev
-    - [appkit-assistant](https://github.com/jenreh/appkit/tree/main/components/appkit-assistant) - AI assistant with MCP server and Skills integration and admin backend
-    - [appkit-imagecreator](https://github.com/jenreh/appkit/tree/main/components/appkit-imagecreator) - Multi-AI image generation and admin backend
-    - some Appkit based [MCP servers](https://github.com/jenreh/appkit/tree/main/components)
+    - [appkit-commons](https://github.com/jenreh/appkit/tree/main/components/appkit-commons) – Configuration management, database helpers, scheduler and dependency injection through a service registry
+    - [appkit-user](https://github.com/jenreh/appkit/tree/main/components/appkit-user) – Enterprise user management with SSO, role-based access control (RBAC), login pages and an admin UI
+    - [appkit-mantine](https://github.com/jenreh/appkit/tree/main/components/appkit-mantine) – Full [Mantine](https://mantine.dev) UI wrapper for Reflex
+    - [appkit-copilotkit](https://github.com/jenreh/appkit/tree/main/components/appkit-copilotkit) – CopilotKit v2 React UI as Reflex components, with a Python AG-UI runtime
   
-    All as components that could be separatly imported in an Appkit based project 
 
 - **[Alloq](https://github.com/jenreh/alloq)** - Resourceplanning and project forecasting for smal teams
 
