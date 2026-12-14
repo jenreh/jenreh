@@ -8,6 +8,7 @@
     - [appkit-user](https://github.com/jenreh/appkit/tree/main/components/appkit-user) – Enterprise user management with SSO, role-based access control (RBAC), login pages and an admin UI
     - [appkit-mantine](https://github.com/jenreh/appkit/tree/main/components/appkit-mantine) – Full [Mantine](https://mantine.dev) UI wrapper for Reflex
     - [appkit-copilotkit](https://github.com/jenreh/appkit/tree/main/components/appkit-copilotkit) – CopilotKit v2 React UI as Reflex components, with a Python AG-UI runtime
+    - [appkit-vault](https://github.com/jenreh/appkit-vault) - Local, **Azure Key Vault** compatible secret store for development
   
 
 - **[Alloq](https://github.com/jenreh/alloq)** - Resourceplanning and project forecasting for smal teams
